@@ -1,1 +1,1 @@
-uhhhh idk on this one
+Log on to lex api website then create training data for bot to understand the intent of the question

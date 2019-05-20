@@ -1,5 +1,6 @@
 * [Introduction](https://github.com/juan-aquino/pineapple-chatbot-manual/wiki)
 * [Getting Started](https://github.com/juan-aquino/pineapple-chatbot-manual/wiki/Getting-Started)
+  * [Step 1: blahblah](https://github.com/juan-aquino/pineapple-chatbot-manual/wiki/Step-1:-Doing-blah-blah)
 
 Links:
 

@@ -1,3 +1,6 @@
+* [Introduction](https://github.com/juan-aquino/pineapple-chatbot-manual/wiki)
+* [Getting Started](https://github.com/juan-aquino/pineapple-chatbot-manual/wiki/Getting-Started)
+
 Links:
 
 [Our Project Page](https://csns.calstatela.edu/department/cs/project/view?id=6628831)

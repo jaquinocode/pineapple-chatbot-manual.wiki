@@ -6,6 +6,10 @@ You can see on this wiki's sidebar (to the right on your desktop) the table of c
 ## General Overview
 First, let's get started on how our project generally works so you have a more intuitive understanding.
 
+The ChatBot takes input question about the university from the user, and returns an answer in the form of links or direct written response.
+
+This is accomplished through the use of a database that holds crawled information from the university website using a Web Crawler. The database contains URLs as well as keywords. We use Amazon Lex to gather intent, then use the database to query for URLs. We then open the queried URLs using python and used spaCy to retrieve direct answers from the HTML.
+
 TODO explanation goes here with possible inclusion of dvd lvl 0 and poster. We'll give a public link to the non-editable presentation here too.
 
 

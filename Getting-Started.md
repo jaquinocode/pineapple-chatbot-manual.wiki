@@ -8,6 +8,6 @@
   * mysql.connector
   * spaCy
   * NLTK
-  * AWS Client - Botto3
+  * Boto (AWS client for python)
 
 ## Helpful stuff to know

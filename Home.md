@@ -6,8 +6,8 @@ You can see on this wiki's sidebar (to the right on your desktop) the table of c
 ## General Overview
 First, let's get started on how our project generally works so you have a more intuitive understanding.
 
-Explanation goes here with possible inclusion of dvd lvl 0 and poster. We'll give a public link to the non-editable presentation here too.
+TODO explanation goes here with possible inclusion of dvd lvl 0 and poster. We'll give a public link to the non-editable presentation here too.
 
 
 ## Demo
-Video of demo recording should go here
+TODO video of demo recording should go here

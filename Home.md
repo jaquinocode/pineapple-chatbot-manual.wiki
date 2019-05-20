@@ -14,4 +14,4 @@ TODO explanation goes here with possible inclusion of dvd lvl 0 and poster. We'l
 
 
 ## Demo
-TODO video of demo recording should go here
+TODO video of demo recording should go here. I can do this part -Juan

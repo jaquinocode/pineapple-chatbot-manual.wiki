@@ -11,7 +11,8 @@ The ChatBot takes input question about the university from the user, and returns
 This is accomplished through the use of a database that holds crawled information from the university website using a Web Crawler. The database contains URLs as well as keywords. We use Amazon Lex to gather intent, then use the database to query for URLs. We then open the queried URLs using python and used spaCy to retrieve direct answers from the HTML.
 
 TODO explanation goes here with possible inclusion of dvd lvl 0 and poster. We'll give a public link to the non-editable presentation here too.
-
+Follow the steps on how to run the server, once the server is up and running, asking school related questions will yield answers depending on how well the bot understands the question. If able to gather the intent of the question, it will respond with a direct answer. If its unable to understand the intent, it will provide links that will closely relate to the question.
+https://docs.google.com/presentation/d/1LALFYkdv3AuGW4HP9_XYlj7tU0toPFzBi_ZuELjugGU/edit
 
 ## Demo
 TODO video of demo recording should go here. I can do this part -Juan

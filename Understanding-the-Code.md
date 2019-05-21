@@ -6,7 +6,7 @@
 ### `spider.py`
  Since his implementation was only meant to gather links, we added the get keywords functionality in this 
  file. This determines which keywords will represent the URL. 
-## ChatBot
+
 
 
 

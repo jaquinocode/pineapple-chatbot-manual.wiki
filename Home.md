@@ -28,7 +28,7 @@ In summary, once you get the server and website set up and running (which we've 
 These inputs and answers are not hard-coded. The intention (i.e. get email) and subject matter (i.e. the professor name) are intelligently grabbed by the Lex API. Variations on what words or grammar you use or even mispellings should for the most part still be understood by the bot. Lex API uses machine learning and language understanding to do this, all you have to do is train Lex with sample data.
 
 ## Contact
-You can email us if you have questions. Be aware that we're busy like everyone else so if what you need can instead be solved by reading the API docs or searching for how to do something on the web than you should do that instead.
+You can email us if you have questions. Be aware that we're busy like everyone else so if what you need can instead be solved by reading the API docs more extensively or searching for how to do something on the web than you should do that instead.
 * Neil Manimtim nm31997@gmail.com
 * Juan Aquino juanaquinomail@gmail.com
 * Calvin Han calvinhan13@gmail.com

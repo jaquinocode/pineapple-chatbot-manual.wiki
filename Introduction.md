@@ -10,10 +10,15 @@ The ChatBot takes input question about the university from the user, and returns
 
 This is accomplished through the use of a database that holds crawled information from the university website using a Web Crawler. The database contains URLs as well as keywords. We use Amazon Lex to gather intent, then use the database to query for URLs. We then open the queried URLs using python and used spaCy to retrieve direct answers from the HTML.
 
-TODO explanation goes here with possible inclusion of DFD lvl 0 and poster. We'll give a public link to the non-editable presentation here too.
+<img src="https://i.imgur.com/mvZrvIN.png" alt="drawing" width="400"/>
+
+_This flow diagram is a general overview of the entire project. It was taken from our presentation/poster. Please see our presentation and poster links on the sidebar for more helpful visuals/text._
+
+To explain the diagram simply, a user first enters a question into the website. Then this input gets fed to Amazon Lex which puts this input into an intention category like the GetEmail intention category or GetPhoneNumber depending on the words they used to ask the question. Lex also extracts the relevant subject words (i.e. professor name), note that we chose to call this an entity so for instance Dr. Kang would be an entity and wanting to get her email is the intention. This is what the 'interpretations' part of the diagram is showing, it's the entity and intention extracted from Lex. sPacy will then get this info and use it to find the email/number or whatever data from the entity by searching the website.
+
+In the case that we can't find any data on this entity or we can't understand the user's intention/entity then we extract the most relevant links that we can find based off these input words (keywords) in our database. Our MySQL Database holds the most relevant links for certain keywords, sort of like what a search engine would do.
+
 Follow the steps on how to run the server, once the server is up and running, asking school related questions will yield answers depending on how well the bot understands the question. If able to gather the intent of the question, it will respond with a direct answer. If its unable to understand the intent, it will provide links that will closely relate to the question.
-(Here is a link to our presentation)
-[Our Final Presentation](https://docs.google.com/presentation/d/1LALFYkdv3AuGW4HP9_XYlj7tU0toPFzBi_ZuELjugGU/edit?usp=sharing)
 
 ## A Visual
 ![demo screenshot](https://i.imgur.com/uQvX5rh.png)

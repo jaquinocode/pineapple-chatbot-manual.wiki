@@ -2,6 +2,7 @@
 * [Introduction](https://github.com/juan-aquino/pineapple-chatbot-manual/wiki)
 * [Getting Started](https://github.com/juan-aquino/pineapple-chatbot-manual/wiki/Getting-Started)
   * [Step 1: Crawling The Website](https://github.com/juan-aquino/pineapple-chatbot-manual/wiki/Step-1:-Crawling-the-CalStateLA-Website)
+    * [Reference](https://github.com/juan-aquino/pineapple-chatbot-manual/wiki/Reference)
   * [Step 2: Creating Intents](https://github.com/juan-aquino/pineapple-chatbot-manual/wiki/Step-2:-Creating-Intents)
   * [Step 3: Running the server](https://github.com/juan-aquino/pineapple-chatbot-manual/wiki/Step-3:-Running-Server)
 

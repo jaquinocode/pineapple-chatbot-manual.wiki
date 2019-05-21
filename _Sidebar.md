@@ -1,5 +1,6 @@
 **Table of Contents**
 * [Introduction](https://github.com/juan-aquino/pineapple-chatbot-manual/wiki)
+
 * [Getting Started](https://github.com/juan-aquino/pineapple-chatbot-manual/wiki/Getting-Started)
   * [Step 1: Crawling The Website](https://github.com/juan-aquino/pineapple-chatbot-manual/wiki/Step-1:-Crawling-the-CalStateLA-Website)
 

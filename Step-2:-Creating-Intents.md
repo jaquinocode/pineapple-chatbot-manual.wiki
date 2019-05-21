@@ -4,7 +4,7 @@
 4. This is where the intents will be created, Create a new intent such as GetEmail, GetOfficeNumber, GetPhoneNumber.
 
 Some sample utterence that may help you along the way as shown in the picture : 
-
+![](https://cdn.discordapp.com/attachments/246527123081134080/580247306100801536/Screen_Shot_2019-05-20_at_9.05.57_PM.png)
 
 Under slots, create a new slot type that will include a list of all the faculty names for 
-![](https://drive.google.com/file/d/1urR8t3YA2Nq3kXhnGSv3g_BU7fIuOfZZ/view?usp=sharing)
+![](https://cdn.discordapp.com/attachments/246527123081134080/580247309485473802/Screen_Shot_2019-05-20_at_9.06.05_PM.png)

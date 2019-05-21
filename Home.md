@@ -15,5 +15,5 @@ Follow the steps on how to run the server, once the server is up and running, as
 (Here is a link to our presentation)
 [Our Final Presentation](https://docs.google.com/presentation/d/1LALFYkdv3AuGW4HP9_XYlj7tU0toPFzBi_ZuELjugGU/edit?usp=sharing)
 
-## Demo
-TODO video of demo recording should go here. I can do this part -Juan
+## Example
+TODO screenshot from poster -Juan

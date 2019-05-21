@@ -15,5 +15,6 @@ Follow the steps on how to run the server, once the server is up and running, as
 (Here is a link to our presentation)
 [Our Final Presentation](https://docs.google.com/presentation/d/1LALFYkdv3AuGW4HP9_XYlj7tU0toPFzBi_ZuELjugGU/edit?usp=sharing)
 
-## Example
-TODO screenshot from poster -Juan
+## A Visual of How it Works
+![demo screenshot](https://i.imgur.com/uQvX5rh.png)
+These inputs and answers are not hard-coded. The intention (i.e. get email) and subject matter (i.e. the professor name) are intelligently grabbed by the Lex API. Variations on what words or grammar you use or even mispellings should for the most part still be understood by the bot. Lex API uses machine learning and language understanding to do this, all you have to do is train Lex with sample data.

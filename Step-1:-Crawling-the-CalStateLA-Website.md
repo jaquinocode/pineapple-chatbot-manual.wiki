@@ -4,4 +4,4 @@ This will create multiple text files. One of which will have all the gathered da
 
 ### 2. Run `populate.py` to store the crawled data
 
-You will need to enter the proper credentials for the MySQL database in `populate.py`. Reminder, you will also need a table named "termXurlXkeywords".  
+You will need to enter the proper credentials for the MySQL database and the project directory in `populate.py`. Reminder, you will also need a table named "termXurlXkeywords".  

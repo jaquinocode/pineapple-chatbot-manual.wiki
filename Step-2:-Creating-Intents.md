@@ -8,3 +8,6 @@ Some sample utterence that may help you along the way as shown in the picture :
 
 Under slots, create a new slot type that will include a list of all the faculty names for different departments, etc. 
 ![](https://cdn.discordapp.com/attachments/246527123081134080/580247309485473802/Screen_Shot_2019-05-20_at_9.06.05_PM.png)
+
+Here's an example of a slot type which is just a variable that holds certain info that you can train it for.
+![](https://i.imgur.com/qtyHYhb.png)

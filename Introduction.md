@@ -16,9 +16,11 @@ _This flow diagram is a general overview of the entire project. It was taken fro
 
 To explain the diagram simply, a user first enters a question into the website. Then this input gets fed to Amazon Lex which puts this input into an intention category like the GetEmail intention category or GetPhoneNumber depending on the words they used to ask the question. Lex also extracts the relevant subject words (i.e. professor name), note that we chose to call this an entity so for instance Dr. Kang would be an entity and wanting to get her email is the intention. This is what the 'interpretations' part of the diagram is showing, it's the entity and intention extracted from Lex. sPacy will then get this info and use it to find the email/number or whatever data from the entity by searching the website.
 
-In the case that we can't find any data on this entity or we can't understand the user's intention/entity then we extract the most relevant links that we can find based off these input words (keywords) in our database. Our MySQL Database holds the most relevant links for certain keywords, sort of like what a search engine would do.
+Then we extract the most relevant links that we can find based off these input words (keywords) in our database. Our MySQL Database holds the most relevant links for certain keywords, sort of like what a search engine would do. Once we get the most relevant URL that holds these entities' info then we send sPacy to get the appropriate data needed which of course requires good data labeling from sPacy and then we give the found info back to the user.
 
-Follow the steps on how to run the server, once the server is up and running, asking school related questions will yield answers depending on how well the bot understands the question. If able to gather the intent of the question, it will respond with a direct answer. If its unable to understand the intent, it will provide links that will closely relate to the question.
+In the case that we can't find any data on this entity or we can't understand the user's intention/entity we just give the user the most relevant link we could find based off their input words (keywords) and hope that any info they want will be there.
+
+In summary, once you get the server and website set up and running (which we've outlined in the guide on the sidebar), asking school related questions will yield answers depending on how well the bot understands the question. If able to gather the intent of the question, it will respond with a direct answer. If its unable to understand the intent, it will provide links that will closely relate to the question.
 
 ## A Visual
 ![demo screenshot](https://i.imgur.com/uQvX5rh.png)

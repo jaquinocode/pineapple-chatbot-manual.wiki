@@ -22,7 +22,7 @@ In the case that we can't find any data on this entity or we can't understand th
 
 In summary, once you get the server and website set up and running (which we've outlined in the guide on the sidebar), asking school related questions will yield answers depending on how well the bot understands the question. If able to gather the intent of the question, it will respond with a direct answer. If its unable to understand the intent, it will provide links that will closely relate to the question.
 
-## A Visual
+## A Short Visual
 ![demo screenshot](https://i.imgur.com/uQvX5rh.png)
 
 These inputs and answers are not hard-coded. The intention (i.e. get email) and subject matter (i.e. the professor name) are intelligently grabbed by the Lex API. Variations on what words or grammar you use or even mispellings should for the most part still be understood by the bot. Lex API uses machine learning and language understanding to do this, all you have to do is train Lex with sample data.

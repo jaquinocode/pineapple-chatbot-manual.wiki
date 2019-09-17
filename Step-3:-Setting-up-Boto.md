@@ -1,4 +1,4 @@
-Boto3 is the name of the python library used that allows you to access AWS services. Since Lex is an AWS service we need boto3 to access Lex.
+Boto3 is the name of the python library used that allows you to access AWS services. Since Lex is an AWS service we need boto3 to access AWS and therefore access Lex.
 
 Read the Quick Start guide here on how to set it up and getting the credentials verified.
 https://boto3.amazonaws.com/v1/documentation/api/latest/index.html

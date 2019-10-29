@@ -4,11 +4,11 @@ Welcome to the Pineapple Chat Bot wiki!
 You can see on this wiki's sidebar (to the right on your desktop) the table of contents essentially of all our pages. Simply read them in order to get a good understanding of how our project works and how to get started.
 
 ## General Overview
-First, let's get started on how our project generally works so you have a more intuitive understanding.
+First, let's get started on how our project generally works so you have a more intuitive understanding of it.
 
-The ChatBot takes input question about the university from the user, and returns an answer in the form of links or direct written response.
+The ChatBot takes input questions about the university from the user, and returns an answer in the form of links or a direct written response.
 
-This is accomplished through the use of a database that holds crawled information from the university website using a Web Crawler. The database contains URLs as well as keywords. We use Amazon Lex to gather intent, then use the database to query for URLs. We then open the queried URLs using python and used spaCy to retrieve direct answers from the HTML.
+This is accomplished through the use of a database that holds crawled information from the university website using a Web Crawler. The database contains URLs as well as keywords. We use Amazon Lex to gather intent, then use the database to query for URLs. We then open the queried URLs using python and spaCy to retrieve direct answers from the HTML.
 
 <img src="https://i.imgur.com/mvZrvIN.png" alt="drawing" width="400"/>
 
@@ -25,7 +25,7 @@ In summary, once you get the server and website set up and running (which we've 
 ## A Short Visual
 ![demo screenshot](https://i.imgur.com/uQvX5rh.png)
 
-These inputs and answers are not hard-coded. The intention (i.e. get email) and subject matter (i.e. the professor name) are intelligently grabbed by the Lex API. Variations on what words or grammar you use or even mispellings should for the most part still be understood by the bot. Lex API uses machine learning and language understanding to do this, all you have to do is train Lex with sample data.
+These inputs and answers are not hard-coded. The intention (i.e. get email) and subject matter (i.e. the professor name) are intelligently grabbed by the Lex API. Variations on what words or grammar you use or even mispellings should for the most part still be understood by the bot. Lex API uses machine learning and language understanding to do this,  and needs to be trained with sample data.
 
 ## Contact
 You can email us if you have questions. Be aware that we're busy like everyone else so if what you need can instead be solved by reading the API docs more extensively or searching for how to do something on the web than you should do that instead.

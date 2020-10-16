@@ -1,4 +1,4 @@
-1. Must create an account on Amazon Web Services
+1. Must have an account on Amazon Web Services, ideally a new account with the 1 year free bonus so you don't have to pay.
 2. Navigate to the Amazon Lex chatbot service
 3. Sign in where you will be taken to a page that allows the creation of a new bot, intents, and slot types. Read the documentation so you know what these things are.
 4. This is where the intents will be created, Create a new intent such as GetEmail, GetOfficeNumber, GetPhoneNumber.

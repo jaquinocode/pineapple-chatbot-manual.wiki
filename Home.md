@@ -1,7 +1,7 @@
 Welcome to the Pineapple Chat Bot wiki!
 
 ## How to navigate wiki
-You can see on this wiki's sidebar (to the right on your desktop) the table of contents essentially of all our pages. Simply read them in order to get a good understanding of how our project works and how to get started.
+You can see on this wiki's sidebar (to the right on desktop) the table of contents essentially of all our pages. Simply read them in order to get a good understanding of how our project works and how to get started.
 
 ## General Overview
 First, let's get started on how our project generally works so you have a more intuitive understanding of it.
